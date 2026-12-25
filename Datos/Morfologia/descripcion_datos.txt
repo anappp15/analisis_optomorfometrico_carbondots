@@ -1,0 +1,11 @@
+Los archivos datos_150, datos_200, datos_250 y datos_300 resultan de la combinación de múltiples archivos exportados desde ImageJ.
+
+La estructura de estos archivos conserva las columnas de parámetros mofrométricos de interés:
+"Area", "Circ". (Circularidad), "Feret", "FeretX", "FeretY", "FeretAngle", "MinFeret", "AR" (Relacion de aspecto), "Round", "Solidity" (Solidez).
+
+Además incluye una columna "Img" que contiene información de la muestra e imágen de origen bajo el formato:
+[Temperatura]-[Nombre de muestra]-[Magnificación]-[Numero de imagen]
+Siendo las magnificaciones posibles:
+A = 10 000, B = 15 000, C = 20 000, D = 25 000, E = 35 000, F = 50 000
+
+Se incluye también la columna "NumMap" con la numeración de mediciones de cada imagen, donde cada numero se asocia a una partícula rastreable en el mapa (outlines) de cada imagen.
