@@ -1,4 +1,6 @@
 # AnalisisOptoMorfometricoCDs
+[![DOI](https://zenodo.org/badge/github/1511621811.svg)](https://doi.org/10.5281/zenodo.25637964)
+
 Este repositorio reporta la metodología y las rutinas de procesado de datos ópticos y morfométricos obtenidos a partir de la caracterización experimental de puntos de carbono (CDs).
 
 ## Organización
@@ -20,5 +22,6 @@ pip install -r requirements.txt
 ```
 
 ## Licencia y citación
-El código fuente se distribuye bajo la licencia MIT.
-Los datos experimentales (Datos/) y las Figuras (Figuras/) están protegidos bajo la licencia Creative Commons Attribution 4.0 International (CC BY 4.0).
+- El código fuente se distribuye bajo la licencia MIT.
+- Los datos experimentales (Datos/) y las Figuras (Figuras/) están protegidos bajo la licencia Creative Commons Attribution 4.0 International (CC BY 4.0).
+Si utilizas estos datos, figuras o rutinas en trabajos derivados, por favor cita este repositorio (https://doi.org/10.5281/zenodo.25637964)
